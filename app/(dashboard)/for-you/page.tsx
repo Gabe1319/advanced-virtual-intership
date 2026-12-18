@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { FaPlay } from "react-icons/fa";
 
 function ForYou() {
   const [data, setData] = React.useState<any>([]);
@@ -37,6 +38,10 @@ function ForYou() {
               <div>
                 <div className="font-bold text-brand-500 mb-2">{book.title}</div>
                 <div className= "text-sm text-brand-900 mb-4">{book.author}</div>
+                <button className="w-10 h-10 rounded-full bg-brand-700">
+  <FaPlay />
+</button>
+<div className="text-sm font-medium text-brand-500">{book.duration}</div>
                 <div></div>
               </div>
               </div>
