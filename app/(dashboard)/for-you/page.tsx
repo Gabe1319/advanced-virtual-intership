@@ -28,9 +28,9 @@ function ForYou() {
               key={book.id}
             >
               <p className=" text-brand-500 w-4/10">{book.subTitle}</p>
-              <div className="flex w-1 bg-black/20"></div>
-              <div>
-                <figure className="w-35 h-35 min-w-35">
+              <div className="w-1 bg-black/20"></div>
+              <div className="flex">
+                <figure className="  w-35 h-35 min-w-35">
                   <img src={book.imageLink} alt={book.title} />
                 </figure>
                 <p>{book.description}</p>
